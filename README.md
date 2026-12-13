@@ -16,7 +16,6 @@
 <div align="center">
 <img src="https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black&style=flat-square" alt="React" />
 <img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&style=flat-square" alt="TypeScript" />
-<img src="https://img.shields.io/badge/Vite-646CFF?logo=vite&style=flat-square" alt="Vite" />
 <img src="https://img.shields.io/badge/Figma-F24E1E?logo=figma&style=flat-square" alt="Figma" />
 <img src="https://img.shields.io/badge/Python-3776AB?logo=python&style=flat-square" alt="Python" />
 <img src="https://img.shields.io/badge/PHP-777BB4?logo=php&style=flat-square" alt="PHP" />
